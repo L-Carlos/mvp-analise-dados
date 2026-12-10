@@ -1,198 +1,198 @@
 ﻿reasonRetired,considerar,sistema
-Engine,1,Motor / PU,
-Accident,0,Não aplicável,
-Collision,0,Não aplicável,
-Gearbox,1,Transmissão,
-Spun off,0,Não aplicável,
-Suspension,1,Chassi / Suspensão / Freios,
-Electrical,1,Elétrica / ERS,
-Transmission,1,Transmissão,
-Brakes,1,Chassi / Suspensão / Freios,
-Clutch,1,Transmissão,
-Collision damage,0,Não aplicável,
-Hydraulics,1,Hidráulica / Pneumática,
-Fuel system,1,Motor / PU,
-Turbo,1,Motor / PU,
-Overheating,1,Motor / PU,
-Ignition,1,Elétrica / ERS,
-Oil leak,1,Motor / PU,
-Throttle,1,Motor / PU,
-Out of fuel,0,Não aplicável,
-Halfshaft,1,Transmissão,
-Oil pressure,1,Motor / PU,
-Wheel,1,Chassi / Suspensão / Freios,
-Fuel pump,1,Motor / PU,
-Withdrew,0,Não aplicável,
-Handling,1,Chassi / Suspensão / Freios,
-Differential,1,Transmissão,
-Tyre,0,Não aplicável,
-Fuel leak,1,Motor / PU,
-Steering,1,Chassi / Suspensão / Freios,
-Power unit,1,Motor / PU,
-Radiator,1,Motor / PU,
-Puncture,0,Não aplicável,
-Wheel bearing,1,Chassi / Suspensão / Freios,
-Water leak,1,Motor / PU,
-Exhaust,1,Motor / PU,
-Alternator,1,Elétrica / ERS,
-Fuel pressure,1,Motor / PU,
-Driveshaft,1,Transmissão,
-Injection,1,Motor / PU,
-Physical,0,Não aplicável,
-Chassis,1,Chassi / Suspensão / Freios,
-Accident in practice,0,Não aplicável,
-Injury,0,Não aplicável,
-Technical infringements,0,Não aplicável,
-Magneto,1,Elétrica / ERS,
-Battery,1,Elétrica / ERS,
-Axle,1,Transmissão,
-Push start,0,Não aplicável,
-Fire,1,Não aplicável,
-Spin,0,Não aplicável,
-Car underweight,0,Não aplicável,
-Fatal accident,0,Não aplicável,
-Power loss,1,Motor / PU,
-Oil pump,1,Motor / PU,
-Mechanical,1,Mecânico (Genérico / Outros),
-Distributor,1,Elétrica / ERS,
-Oil pipe,1,Motor / PU,
-Accident damage,0,Não aplicável,
-Vibrations,1,Chassi / Suspensão / Freios,
-Rear wing,0,Não aplicável,
-Broken wing,0,Não aplicável,
-Retirement,0,Não aplicável,
-Unwell,0,Não aplicável,
-Water pressure,1,Motor / PU,
-Wheel nut,1,Chassi / Suspensão / Freios,
-Illegal car change,0,Não aplicável,
-Injury in practice,0,Não aplicável,
-Received outside assistance,0,Não aplicável,
-Undertray,0,Não aplicável,
-Illegal skid block wear,0,Não aplicável,
-Money dispute,0,Não aplicável,
-Accident in qualifying,0,Não aplicável,
-Puncture damage,0,Não aplicável,
-Ignored red light,0,Não aplicável,
-Illegal rear wing,0,Não aplicável,
-Engine valve,1,Motor / PU,
-Water pump,1,Motor / PU,
-Illegal start,0,Não aplicável,
-Fuel,0,Não aplicável,
-Illegal pit stop,0,Não aplicável,
-Illegal brake ducts,0,Não aplicável,
-Fatal accident in qualifying,0,Não aplicável,
-Wheel rim,1,Chassi / Suspensão / Freios,
-Front wing,0,Não aplicável,
-Safety concerns,0,Não aplicável,
-Compressor,1,Motor / PU,
-Practice only,0,Não aplicável,
-Pneumatics,1,Hidráulica / Pneumática,
-Fuel rig,1,Motor / PU,
-Missed weight check,0,Não aplicável,
-Unfit,0,Não aplicável,
-Illegal bodywork,0,Não aplicável,
-Spark plugs,1,Elétrica / ERS,
-Fuel pipe,1,Motor / PU,
-Fuel injection,1,Motor / PU,
-Reversed in pits,0,Não aplicável,
-Illegal fuel,0,Não aplicável,
-Reserve driver,0,Não aplicável,
-Car damaged in practice,0,Não aplicável,
-Fatal collision,0,Não aplicável,
-Water pipe,1,Motor / PU,
-Loose wheel,1,Chassi / Suspensão / Freios,
-Technical defect,1,Mecânico (Genérico / Outros),
-Drivetrain,1,Transmissão,
-Accident in warm-up,0,Não aplicável,
-Illegal race entry,0,Não aplicável,
-Car seized by police,0,Não aplicável,
-Overtaking on formation lap,0,Não aplicável,
-Camshaft,1,Motor / PU,
-Turbocharger,1,Motor / PU,
-Oil line,1,Motor / PU,
-Supercharger,1,Motor / PU,
-Illness,0,Não aplicável,
-Fire extinguisher,1,Mecânico (Genérico / Outros),
-Push start in pits,0,Não aplicável,
-Fatal accident in practice,0,Não aplicável,
-Broken floor,0,Não aplicável,
-Electronics,1,Elétrica / ERS,
-Coolant leak,1,Motor / PU,
-Launch control,1,Elétrica / ERS,
-Car raced by Jarier,0,Não aplicável,
-Car raced by Rodríguez,0,Não aplicável,
-Ignored black flag,0,Não aplicável,
-Brake bias,1,Chassi / Suspensão / Freios,
-Power steering,1,Chassi / Suspensão / Freios,
-Car raced by Bondurant,0,Não aplicável,
-Camera car,0,Não aplicável,
-Car raced by Hobbs,0,Não aplicável,
-Car raced by Daigh,0,Não aplicável,
-Stalled,0,Não aplicável,
-Fatal accident in support race,0,Não aplicável,
-Car raced by Villoresi,0,Não aplicável,
-Car raced by Gregory,0,Não aplicável,
-Incorrect starting procedure,0,Não aplicável,
-Car raced by Fabi,0,Não aplicável,
-Water radiator,1,Motor / PU,
-Car raced by Patrese,0,Não aplicável,
-Car raced by Surer,0,Não aplicável,
-Tyre dispute,0,Não aplicável,
-Incorrect grid formation,0,Não aplicável,
-Ignored yellow flags,0,Não aplicável,
-Illegal tyre change,0,Não aplicável,
-Car raced by Belsø,0,Não aplicável,
-Car raced by Gethin,0,Não aplicável,
-Car not ready,0,Não aplicável,
-Car raced by Beltoise,0,Não aplicável,
-Car raced by Marko,0,Não aplicável,
-Car raced by Ganley,0,Não aplicável,
-Car raced by Schenken,0,Não aplicável,
-Car raced by Raby,0,Não aplicável,
-Car raced by Gurney,0,Não aplicável,
-Car raced by Hailwood,0,Não aplicável,
-Starter,1,Elétrica / ERS,
-Car raced by Pirocchi,0,Não aplicável,
-Car raced by Surtees,0,Não aplicável,
-Car raced by Bonnier,0,Não aplicável,
-Car raced by Trintignant,0,Não aplicável,
-Car unraceworthy,0,Não aplicável,
-Car raced by Irwin,0,Não aplicável,
-Driving too slowly,0,Não aplicável,
-Car raced by Posey,0,Não aplicável,
-Additional brake fluid,0,Não aplicável,
-Illegal car repairs,0,Não aplicável,
-Failed to serve stop-go penalty,0,Não aplicável,
-Pit fire,0,Não aplicável,
-Crankshaft,1,Motor / PU,
-Illegal undertray mounting,0,Não aplicável,
-Illegal front wing endplates,0,Não aplicável,
-Ignored yellow flags in practice,0,Não aplicável,
-Wrong tyres,0,Não aplicável,
-Traction control,1,Elétrica / ERS,
-Car damaged,0,Não aplicável,
-Safety belt,1,Mecânico (Genérico / Outros),
-Rejoined track illegally,0,Não aplicável,
-Failed scrutineering,0,Não aplicável,
-Track rod,1,Chassi / Suspensão / Freios,
-KERS failure,1,Elétrica / ERS,
-Airbox,1,Motor / PU,
-Misled stewards,0,Não aplicável,
-Ignored blue flags,0,Não aplicável,
-Caused collision with Trulli,0,Não aplicável,
-Tyre temperature,0,Não aplicável,
-Hybrid system,1,Elétrica / ERS,
-Wheel hub,1,Chassi / Suspensão / Freios,
-Energy storage system failure,1,Elétrica / ERS,
-Illegal floor,0,Não aplicável,
-Fuel cell,1,Motor / PU,
-Tyre shortage,0,Não aplicável,
-Mechenical,1,Mecânico (Genérico / Outros),
-Driveshaft hub,1,Transmissão,
-Fuel sample,0,Não aplicável,
-Cooling system,1,Motor / PU,
-Car damaged in qualifying,0,Não aplicável,
-Accident on formation lap,0,Não aplicável,
-Pit stop issue,0,Não aplicável,
-Broken seat,1,Não aplicável,
-Safety switch,1,Elétrica / ERS,
+Engine,1,Motor / PU
+Accident,0,Não aplicável
+Collision,0,Não aplicável
+Gearbox,1,Transmissão
+Spun off,0,Não aplicável
+Suspension,1,Chassi / Suspensão / Freios
+Electrical,1,Elétrica / ERS
+Transmission,1,Transmissão
+Brakes,1,Chassi / Suspensão / Freios
+Clutch,1,Transmissão
+Collision damage,0,Não aplicável
+Hydraulics,1,Hidráulica / Pneumática
+Fuel system,1,Motor / PU
+Turbo,1,Motor / PU
+Overheating,1,Motor / PU
+Ignition,1,Elétrica / ERS
+Oil leak,1,Motor / PU
+Throttle,1,Motor / PU
+Out of fuel,0,Não aplicável
+Halfshaft,1,Transmissão
+Oil pressure,1,Motor / PU
+Wheel,1,Chassi / Suspensão / Freios
+Fuel pump,1,Motor / PU
+Withdrew,0,Não aplicável
+Handling,1,Chassi / Suspensão / Freios
+Differential,1,Transmissão
+Tyre,0,Não aplicável
+Fuel leak,1,Motor / PU
+Steering,1,Chassi / Suspensão / Freios
+Power unit,1,Motor / PU
+Radiator,1,Motor / PU
+Puncture,0,Não aplicável
+Wheel bearing,1,Chassi / Suspensão / Freios
+Water leak,1,Motor / PU
+Exhaust,1,Motor / PU
+Alternator,1,Elétrica / ERS
+Fuel pressure,1,Motor / PU
+Driveshaft,1,Transmissão
+Injection,1,Motor / PU
+Physical,0,Não aplicável
+Chassis,1,Chassi / Suspensão / Freios
+Accident in practice,0,Não aplicável
+Injury,0,Não aplicável
+Technical infringements,0,Não aplicável
+Magneto,1,Elétrica / ERS
+Battery,1,Elétrica / ERS
+Axle,1,Transmissão
+Push start,0,Não aplicável
+Fire,1,Não aplicável
+Spin,0,Não aplicável
+Car underweight,0,Não aplicável
+Fatal accident,0,Não aplicável
+Power loss,1,Motor / PU
+Oil pump,1,Motor / PU
+Mechanical,1,Mecânico (Genérico / Outros)
+Distributor,1,Elétrica / ERS
+Oil pipe,1,Motor / PU
+Accident damage,0,Não aplicável
+Vibrations,1,Chassi / Suspensão / Freios
+Rear wing,0,Não aplicável
+Broken wing,0,Não aplicável
+Retirement,0,Não aplicável
+Unwell,0,Não aplicável
+Water pressure,1,Motor / PU
+Wheel nut,1,Chassi / Suspensão / Freios
+Illegal car change,0,Não aplicável
+Injury in practice,0,Não aplicável
+Received outside assistance,0,Não aplicável
+Undertray,0,Não aplicável
+Illegal skid block wear,0,Não aplicável
+Money dispute,0,Não aplicável
+Accident in qualifying,0,Não aplicável
+Puncture damage,0,Não aplicável
+Ignored red light,0,Não aplicável
+Illegal rear wing,0,Não aplicável
+Engine valve,1,Motor / PU
+Water pump,1,Motor / PU
+Illegal start,0,Não aplicável
+Fuel,0,Não aplicável
+Illegal pit stop,0,Não aplicável
+Illegal brake ducts,0,Não aplicável
+Fatal accident in qualifying,0,Não aplicável
+Wheel rim,1,Chassi / Suspensão / Freios
+Front wing,0,Não aplicável
+Safety concerns,0,Não aplicável
+Compressor,1,Motor / PU
+Practice only,0,Não aplicável
+Pneumatics,1,Hidráulica / Pneumática
+Fuel rig,1,Motor / PU
+Missed weight check,0,Não aplicável
+Unfit,0,Não aplicável
+Illegal bodywork,0,Não aplicável
+Spark plugs,1,Elétrica / ERS
+Fuel pipe,1,Motor / PU
+Fuel injection,1,Motor / PU
+Reversed in pits,0,Não aplicável
+Illegal fuel,0,Não aplicável
+Reserve driver,0,Não aplicável
+Car damaged in practice,0,Não aplicável
+Fatal collision,0,Não aplicável
+Water pipe,1,Motor / PU
+Loose wheel,1,Chassi / Suspensão / Freios
+Technical defect,1,Mecânico (Genérico / Outros)
+Drivetrain,1,Transmissão
+Accident in warm-up,0,Não aplicável
+Illegal race entry,0,Não aplicável
+Car seized by police,0,Não aplicável
+Overtaking on formation lap,0,Não aplicável
+Camshaft,1,Motor / PU
+Turbocharger,1,Motor / PU
+Oil line,1,Motor / PU
+Supercharger,1,Motor / PU
+Illness,0,Não aplicável
+Fire extinguisher,1,Mecânico (Genérico / Outros)
+Push start in pits,0,Não aplicável
+Fatal accident in practice,0,Não aplicável
+Broken floor,0,Não aplicável
+Electronics,1,Elétrica / ERS
+Coolant leak,1,Motor / PU
+Launch control,1,Elétrica / ERS
+Car raced by Jarier,0,Não aplicável
+Car raced by Rodríguez,0,Não aplicável
+Ignored black flag,0,Não aplicável
+Brake bias,1,Chassi / Suspensão / Freios
+Power steering,1,Chassi / Suspensão / Freios
+Car raced by Bondurant,0,Não aplicável
+Camera car,0,Não aplicável
+Car raced by Hobbs,0,Não aplicável
+Car raced by Daigh,0,Não aplicável
+Stalled,0,Não aplicável
+Fatal accident in support race,0,Não aplicável
+Car raced by Villoresi,0,Não aplicável
+Car raced by Gregory,0,Não aplicável
+Incorrect starting procedure,0,Não aplicável
+Car raced by Fabi,0,Não aplicável
+Water radiator,1,Motor / PU
+Car raced by Patrese,0,Não aplicável
+Car raced by Surer,0,Não aplicável
+Tyre dispute,0,Não aplicável
+Incorrect grid formation,0,Não aplicável
+Ignored yellow flags,0,Não aplicável
+Illegal tyre change,0,Não aplicável
+Car raced by Belsø,0,Não aplicável
+Car raced by Gethin,0,Não aplicável
+Car not ready,0,Não aplicável
+Car raced by Beltoise,0,Não aplicável
+Car raced by Marko,0,Não aplicável
+Car raced by Ganley,0,Não aplicável
+Car raced by Schenken,0,Não aplicável
+Car raced by Raby,0,Não aplicável
+Car raced by Gurney,0,Não aplicável
+Car raced by Hailwood,0,Não aplicável
+Starter,1,Elétrica / ERS
+Car raced by Pirocchi,0,Não aplicável
+Car raced by Surtees,0,Não aplicável
+Car raced by Bonnier,0,Não aplicável
+Car raced by Trintignant,0,Não aplicável
+Car unraceworthy,0,Não aplicável
+Car raced by Irwin,0,Não aplicável
+Driving too slowly,0,Não aplicável
+Car raced by Posey,0,Não aplicável
+Additional brake fluid,0,Não aplicável
+Illegal car repairs,0,Não aplicável
+Failed to serve stop-go penalty,0,Não aplicável
+Pit fire,0,Não aplicável
+Crankshaft,1,Motor / PU
+Illegal undertray mounting,0,Não aplicável
+Illegal front wing endplates,0,Não aplicável
+Ignored yellow flags in practice,0,Não aplicável
+Wrong tyres,0,Não aplicável
+Traction control,1,Elétrica / ERS
+Car damaged,0,Não aplicável
+Safety belt,1,Mecânico (Genérico / Outros)
+Rejoined track illegally,0,Não aplicável
+Failed scrutineering,0,Não aplicável
+Track rod,1,Chassi / Suspensão / Freios
+KERS failure,1,Elétrica / ERS
+Airbox,1,Motor / PU
+Misled stewards,0,Não aplicável
+Ignored blue flags,0,Não aplicável
+Caused collision with Trulli,0,Não aplicável
+Tyre temperature,0,Não aplicável
+Hybrid system,1,Elétrica / ERS
+Wheel hub,1,Chassi / Suspensão / Freios
+Energy storage system failure,1,Elétrica / ERS
+Illegal floor,0,Não aplicável
+Fuel cell,1,Motor / PU
+Tyre shortage,0,Não aplicável
+Mechenical,1,Mecânico (Genérico / Outros)
+Driveshaft hub,1,Transmissão
+Fuel sample,0,Não aplicável
+Cooling system,1,Motor / PU
+Car damaged in qualifying,0,Não aplicável
+Accident on formation lap,0,Não aplicável
+Pit stop issue,0,Não aplicável
+Broken seat,1,Não aplicável
+Safety switch,1,Elétrica / ERS
