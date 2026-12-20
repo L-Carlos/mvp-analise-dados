@@ -8,7 +8,7 @@
 
 **Versão entregue:** 20/12/2026 — Dataset F1DB `9dbbb9f`, release `v2026.21.0`
 
-**Google Colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1fOHIn32lYXoRP4_thb4HjTdRK4gy0Vz3?usp=sharing)
+**Google Colab:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/L-Carlos/mvp-analise-dados/blob/main/MVP_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas_(40530010055_20260_02).ipynb)
 
 # Análise de Confiabilidade na Fórmula 1
 
